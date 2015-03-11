@@ -1,4 +1,6 @@
-### Programmatic Usage
+Server
+
+[![GoDoc](https://godoc.org/github.com/jpillora/chisel/chiseld/server?status.svg)](https://godoc.org/github.com/jpillora/chisel/chiseld/server)
 
 ``` go
 func makeServer() (*chiselserver.Server, error) {
@@ -15,6 +17,10 @@ func makeServer() (*chiselserver.Server, error) {
 	return s, nil
 }
 ```
+
+Client
+
+[![GoDoc](https://godoc.org/github.com/jpillora/chisel/chisel-forward/client?status.svg)](https://godoc.org/github.com/jpillora/chisel/chisel-forward/client)
 
 ``` go
 func makeClient() (*chiselclient.Client, error) {
